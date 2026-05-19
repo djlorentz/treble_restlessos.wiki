@@ -53,7 +53,7 @@ requirement is that the file ```src/treble_app/TrebleApp.apk exists.
 Once the TrebleApp.apk is available the build script can be run
 
 ```sh
-scritps/build.sh
+scripts/build.sh
 ```
 
 The GSI output can be found at
