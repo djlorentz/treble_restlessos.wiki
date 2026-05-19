@@ -35,7 +35,7 @@ project's github yaml scripts.
 The bootstrap script gets all of the source required to build the GSI,
 this should be usable with curl | sh.
 
-The project private signing key is not available so we have commented out the
+The project private signing key is not available so I have commented out the
 following line from the downloaded manifest in ```.repo/local_manifests/default.xml```.
 
 ```xml
