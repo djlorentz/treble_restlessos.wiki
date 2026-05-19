@@ -1,5 +1,3 @@
-# Notes
-
 I really like this project as the unofficial spin of Graphene, works out of the
 box and is well put together.
 
